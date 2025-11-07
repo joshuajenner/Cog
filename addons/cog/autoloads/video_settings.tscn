@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://c8ydx1do2fom3"]
 
-[ext_resource type="Script" path="res://addons/cog/autoloads/video_settings.gd" id="1_k5svp"]
+[ext_resource type="Script" uid="uid://b7sgqq4mepax0" path="res://addons/cog/autoloads/video_settings.gd" id="1_k5svp"]
 
 [node name="VideoSettings" type="Node"]
 script = ExtResource("1_k5svp")

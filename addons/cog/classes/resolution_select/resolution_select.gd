@@ -3,10 +3,30 @@ extends OptionButton
 
 
 # Edit supported resolutions here
+# Refer to the Steam Hardware survey for resolutions to support
+# https://store.steampowered.com/hwsurvey/Steam-Hardware-Software-Survey-Welcome-to-Steam
 var _resolutions: Array[Vector2i] = [
+	# 16:9
+	Vector2i(3840, 2160),
+	Vector2i(2560, 1440),
 	Vector2i(1920, 1080),
+	Vector2i(1366, 768),
 	Vector2i(1360, 768),
-	Vector2i(1280, 720)
+	Vector2i(1280, 720),
+	# 16:10
+	Vector2i(2560, 1600),
+	Vector2i(1920, 1200),
+	Vector2i(1680, 1050),
+	Vector2i(1440, 900),
+	Vector2i(1280, 800),
+	#4:3
+	Vector2i(1024, 768),
+	Vector2i(800, 600),
+	Vector2i(640, 480),
+	# 5:4? According to Steam
+	Vector2i(1280, 1024),
+	# I think this is Steam Deck related?
+	Vector2i(800, 1280)
 ]
 
 
